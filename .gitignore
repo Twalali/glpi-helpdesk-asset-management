@@ -1,0 +1,26 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets/
+credentials/
+
+# Database backups and dumps
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# GLPI application and user data
+config_db.php
+glpicrypt.key
+files/
+marketplace/
+plugins/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
