@@ -21,7 +21,7 @@ The project is deployed locally on Kali Linux and focuses on practical IT suppor
 - [x] GLPI installation and initial configuration
 - [x] Apache and MariaDB configuration
 - [x] Employee account creation
-- [x] IT asset registration (8 computers)
+- [x] IT asset registration (9 computers)
 - [x] Initial support ticket creation
 - [ ] Complete asset inventory
 - [ ] Technician assignment and permissions
