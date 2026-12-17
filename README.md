@@ -45,7 +45,14 @@ The lab uses fictional employees, equipment and support incidents. It does not c
 
 ## Screenshots
 
-Screenshots of the actual GLPI environment will be added as implementation progresses.
+![Asset inventory](screenshots/assets.png)
+![Support tickets](screenshots/tickets.png)
+
+## Documentation
+
+- [Backup and recovery](docs/backup-and-recovery.md)
+- [Ticket management](docs/ticket-management.md)
+- [Recovery test evidence](evidence/recovery-test.md)
 
 ## Security
 
