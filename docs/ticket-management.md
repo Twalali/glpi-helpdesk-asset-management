@@ -35,4 +35,4 @@ Lab: GLPI on Kali Linux. All users, computers and incidents are fictional.
 
 Screenshot of the ticket list: `screenshots/tickets.png`.
 
-Progress: [update this line to say which tickets have been assigned, solved or closed]
+Progress: In progress

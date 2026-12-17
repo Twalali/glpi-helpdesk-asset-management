@@ -26,7 +26,7 @@ The project is deployed locally on Kali Linux and focuses on practical IT suppor
 - [ ] Complete asset inventory
 - [ ] Technician assignment and permissions
 - [ ] Ticket lifecycle management
-- [ ] Database backup and recovery testing
+- [x] Database backup and recovery testing
 - [ ] Technical documentation
 
 ## Demonstration Environment
